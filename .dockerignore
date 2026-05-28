@@ -1,0 +1,23 @@
+# Dependencies — diinstall ulang di dalam container
+node_modules
+
+# Build output — dihasilkan ulang oleh `npm run build` di dalam container
+dist
+
+# Secrets — JANGAN masuk ke image
+.env
+.env.*
+.env.local
+.env.production
+
+# Version control
+.git
+.gitignore
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
